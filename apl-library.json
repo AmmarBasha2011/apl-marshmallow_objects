@@ -1,0 +1,20 @@
+{
+  "name": "marshmallow_objects",
+  "package": "marshmallow-objects",
+  "version": "1.0.0",
+  "title": "مكتبة marshmallow_objects للغة APL",
+  "description": "مكتبة marshmallow_objects للغة APL. كلمات عربية للغة APL تلف حزمة marshmallow_objects.",
+  "entry": "marshmallow_objects_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "marshmallow-objects"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "marshmallow_objects"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-marshmallow_objects"
+}
