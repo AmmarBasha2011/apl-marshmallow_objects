@@ -1,3 +1,5 @@
+Last updated: 2026-12-21
+
 # مكتبة marshmallow_objects للغة APL
 
 مكتبة marshmallow_objects للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `marshmallow_objects`.
